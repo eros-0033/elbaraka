@@ -75,7 +75,7 @@ export default function Navbar() {
           {/* CTA + Mobile Toggle */}
           <div className="flex items-center gap-3">
             <a
-              href="tel:+212000000000"
+              href="tel:+212660824499"
               className="hidden sm:flex items-center gap-2 px-4 py-2 rounded-lg font-semibold text-sm transition-all duration-300 hover:scale-105 active:scale-95"
               style={{
                 background: "hsl(10, 72%, 45%)",
@@ -129,7 +129,7 @@ export default function Navbar() {
                 </a>
               ))}
               <a
-                href="tel:+212000000000"
+                href="tel:+212660824499"
                 className="flex items-center justify-center gap-2 py-3 rounded-lg font-semibold mt-2"
                 style={{
                   background: "hsl(10, 72%, 45%)",

@@ -97,12 +97,12 @@ export default function Contact() {
                 </div>
               </div>
               <a
-                href="tel:+212000000000"
+                href="tel:+212660824499"
                 className="block text-3xl font-black transition-colors hover:opacity-80"
                 style={{ color: "hsl(10, 72%, 58%)" }}
                 data-testid="link-phone"
               >
-                +212 6XX-XXXXXX
+                06 60 82 44 99
               </a>
               <p className="text-sm mt-2" style={{ color: "hsl(30, 25%, 58%)" }}>
                 Répondons à vos questions, prenons vos commandes.
@@ -430,7 +430,7 @@ export default function Contact() {
                     {[
                       { icon: Facebook, href: "#", label: "Facebook", color: "hsl(220, 60%, 55%)" },
                       { icon: Instagram, href: "#", label: "Instagram", color: "hsl(330, 70%, 55%)" },
-                      { icon: MessageCircle, href: "https://wa.me/212000000000", label: "WhatsApp", color: "hsl(140, 55%, 45%)" },
+                      { icon: MessageCircle, href: "https://wa.me/212660824499", label: "WhatsApp", color: "hsl(140, 55%, 45%)" },
                     ].map(({ icon: Icon, href, label, color }) => (
                       <a
                         key={label}

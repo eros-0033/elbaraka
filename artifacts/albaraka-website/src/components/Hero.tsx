@@ -103,7 +103,7 @@ export default function Hero() {
           className="flex flex-col sm:flex-row items-center justify-center gap-4"
         >
           <a
-            href="tel:+212000000000"
+            href="tel:+212660824499"
             className="flex items-center gap-3 px-8 py-4 rounded-xl font-bold text-base transition-all duration-300 hover:scale-105 active:scale-95 hover:shadow-2xl"
             style={{
               background: "hsl(10, 72%, 45%)",

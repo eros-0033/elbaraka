@@ -49,7 +49,7 @@ export default function Footer() {
               {[
                 { icon: Facebook, href: "#", label: "Facebook", color: "hsl(220, 60%, 62%)" },
                 { icon: Instagram, href: "#", label: "Instagram", color: "hsl(330, 65%, 60%)" },
-                { icon: MessageCircle, href: "https://wa.me/212000000000", label: "WhatsApp", color: "hsl(140, 55%, 50%)" },
+                { icon: MessageCircle, href: "https://wa.me/212660824499", label: "WhatsApp", color: "hsl(140, 55%, 50%)" },
               ].map(({ icon: Icon, href, label, color }) => (
                 <a
                   key={label}
@@ -125,12 +125,12 @@ export default function Footer() {
                   Tel :
                 </span>{" "}
                 <a
-                  href="tel:+212000000000"
+                  href="tel:+212660824499"
                   className="hover:opacity-80 transition-opacity"
                   style={{ color: "hsl(10, 72%, 58%)" }}
                   data-testid="link-footer-phone"
                 >
-                  +212 6XX-XXXXXX
+                  06 60 82 44 99
                 </a>
               </p>
               <p>
