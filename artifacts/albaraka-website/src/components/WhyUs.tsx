@@ -5,39 +5,33 @@ import { ShieldCheck, BadgeDollarSign, Leaf, ChefHat, Timer, MapPin } from "luci
 const features = [
   {
     icon: ShieldCheck,
-    title: "100% Halal Certifié",
-    titleAr: "حلال 100%",
-    desc: "Abattage selon la charia. Certification officielle affichée en boutique.",
+    title: "100٪ حلال معتمد",
+    desc: "ذبح وفق الشريعة الإسلامية. الشهادة الرسمية معروضة في المحل.",
   },
   {
     icon: BadgeDollarSign,
-    title: "Prix Honnêtes",
-    titleAr: "أسعار عادلة",
-    desc: "Pas de surprises. Des tarifs justes pour le quartier, affichés clairement.",
+    title: "أسعار عادلة",
+    desc: "لا مفاجآت. أسعار واضحة وعادلة للحي، معروضة بكل شفافية.",
   },
   {
     icon: Leaf,
-    title: "Fraîcheur Garantie",
-    titleAr: "طازجية مضمونة",
-    desc: "Livraisons fraîches chaque matin. Si c'est pas frais, on le sert pas.",
+    title: "طازجية مضمونة",
+    desc: "وصلات طازجة كل صباح. إذا ما كانش طازج، ما نبيعوش.",
   },
   {
     icon: ChefHat,
-    title: "Bouchers Experts",
-    titleAr: "قصابون محترفون",
-    desc: "Des décennies de métier. Chaque coupe est précise, chaque conseil sincère.",
+    title: "قصابون محترفون",
+    desc: "عقود من المهنة. كل قطعة بدقة، وكل نصيحة بصدق.",
   },
   {
     icon: Timer,
-    title: "Service Rapide",
-    titleAr: "خدمة سريعة",
-    desc: "On respecte votre temps. Le service est efficace, même aux heures de pointe.",
+    title: "خدمة سريعة",
+    desc: "نحترم وقتكم. الخدمة سريعة وفعالة حتى في أوقات الذروة.",
   },
   {
     icon: MapPin,
-    title: "Ancré dans Salé",
-    titleAr: "جذورنا في سلا",
-    desc: "On connaît nos clients par leur prénom. Al-Baraka, c'est votre boucherie de quartier.",
+    title: "جذورنا في سلا",
+    desc: "نعرف زبائننا بأسمائهم. البركة هي مجزرة حيكم منذ الأزل.",
   },
 ];
 
@@ -74,28 +68,28 @@ export default function WhyUs() {
           <div className="flex items-center justify-center gap-3 mb-4">
             <div className="h-px w-12 ember-gradient" />
             <span
-              className="text-xs font-semibold tracking-[0.2em] uppercase"
+              className="text-xs font-semibold tracking-[0.2em] uppercase font-arabic"
               style={{ color: "hsl(10, 72%, 55%)" }}
             >
-              Pourquoi Nous Choisir
+              لماذا تختارنا
             </span>
             <div className="h-px w-12 ember-gradient" />
           </div>
 
           <h2
-            className="text-4xl sm:text-5xl font-black mb-4 leading-tight"
+            className="text-4xl sm:text-5xl font-black mb-4 leading-tight font-arabic"
             style={{ color: "hsl(30, 40%, 93%)" }}
           >
-            Ce qui nous rend
+            ما الذي
             <br />
-            <span style={{ color: "hsl(10, 72%, 55%)" }}>différents</span>
+            <span style={{ color: "hsl(10, 72%, 55%)" }}>يميزنا</span>
           </h2>
 
           <p
             className="font-arabic text-lg"
             style={{ color: "hsl(36, 70%, 55%)", direction: "rtl" }}
           >
-            الجودة ليست خيارا — هي طريقتنا في الحياة
+            الجودة ليست خياراً — هي طريقتنا في الحياة
           </p>
         </motion.div>
 
@@ -145,19 +139,13 @@ export default function WhyUs() {
 
               {/* Title */}
               <h3
-                className="font-bold text-lg mb-1"
+                className="font-bold text-lg mb-3 font-arabic"
                 style={{ color: "hsl(30, 40%, 90%)" }}
               >
                 {feature.title}
               </h3>
               <p
-                className="font-arabic text-sm mb-3"
-                style={{ color: "hsl(36, 65%, 52%)", direction: "rtl" }}
-              >
-                {feature.titleAr}
-              </p>
-              <p
-                className="text-sm leading-relaxed"
+                className="text-sm leading-relaxed font-arabic"
                 style={{ color: "hsl(30, 20%, 58%)" }}
               >
                 {feature.desc}

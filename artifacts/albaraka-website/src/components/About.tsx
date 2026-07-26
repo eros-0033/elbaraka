@@ -5,18 +5,18 @@ import { Award, Heart, Users } from "lucide-react";
 const pillars = [
   {
     icon: Award,
-    title: "Halal Garanti",
-    desc: "Chaque bête est abattue selon les règles islamiques strictes. Notre certification est renouvelée chaque année.",
+    title: "حلال مضمون",
+    desc: "كل دابة تُذبح وفق الشريعة الإسلامية. شهادتنا الرسمية تُجدَّد كل عام.",
   },
   {
     icon: Heart,
-    title: "Fait avec Passion",
-    desc: "Le feu, la braise, les épices — c'est un art que nous pratiquons avec fierté depuis des décennies.",
+    title: "صنع بشغف",
+    desc: "النار والجمر والبهارات — هذا فن نمارسه بكل فخر منذ عقود.",
   },
   {
     icon: Users,
-    title: "Ancré à Salé",
-    desc: "Voisins, familles, commerçants — Al-Baraka est dans l'ADN de notre quartier. On se connaît ici.",
+    title: "متجذرون في سلا",
+    desc: "الجيران، العائلات، التجار — البركة في صلب أحيائنا. نعرف بعضنا هنا.",
   },
 ];
 
@@ -53,7 +53,7 @@ export default function About() {
             >
               <img
                 src="/about.jpg"
-                alt="Notre boucher artisan à Al-Baraka"
+                alt="القصاب الحرفي في مجزرة البركة"
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
@@ -85,10 +85,10 @@ export default function About() {
                 البركة
               </div>
               <div
-                className="text-xs font-semibold tracking-widest uppercase mt-1"
+                className="text-xs font-semibold tracking-widest uppercase mt-1 font-arabic"
                 style={{ color: "hsl(30, 30%, 55%)" }}
               >
-                Salé, Maroc
+                سلا، المغرب
               </div>
             </motion.div>
 
@@ -113,42 +113,42 @@ export default function About() {
             <div className="flex items-center gap-3 mb-6">
               <div className="h-px w-8 ember-gradient" />
               <span
-                className="text-xs font-semibold tracking-[0.2em] uppercase"
+                className="text-xs font-semibold tracking-[0.2em] uppercase font-arabic"
                 style={{ color: "hsl(10, 72%, 55%)" }}
               >
-                Notre Histoire
+                قصتنا
               </span>
             </div>
 
             <h2
-              className="text-4xl sm:text-5xl font-black mb-3 leading-tight"
+              className="text-4xl sm:text-5xl font-black mb-3 leading-tight font-arabic"
               style={{ color: "hsl(30, 40%, 93%)" }}
             >
-              Une famille,
+              عائلة واحدة،
               <br />
               <span style={{ color: "hsl(10, 72%, 55%)" }}>
-                un quartier,
+                حي واحد،
               </span>
               <br />
-              une passion.
+              شغف واحد.
             </h2>
 
             <p
-              className="font-arabic text-lg mb-6 dir-rtl"
+              className="font-arabic text-lg mb-6"
               style={{ color: "hsl(36, 70%, 58%)", direction: "rtl" }}
             >
               نحن هنا منذ زمن طويل، نخدم أهل سلا بالمحبة والأمانة
             </p>
 
             <div
-              className="text-base leading-relaxed mb-6 space-y-4"
-              style={{ color: "hsl(30, 25%, 68%)" }}
+              className="text-base leading-relaxed mb-6 space-y-4 font-arabic"
+              style={{ color: "hsl(30, 25%, 68%)", direction: "rtl" }}
             >
               <p>
-                Chez Al-Baraka, on ne vend pas simplement de la viande — on entretient une relation de confiance avec chaque famille qui franchit notre porte. Notre boucherie est un pilier du quartier Mediouna depuis des années, portée par la même exigence : de la fraîcheur, du respect, et des prix honnêtes.
+                في مجزرة البركة، لا نبيع اللحم فقط — نبني علاقة ثقة مع كل عائلة تطرق بابنا. مجزرتنا ركيزة حي المدوينة منذ سنوات، تحملها نفس القيم: الطازجية والاحترام والأسعار العادلة.
               </p>
               <p>
-                Notre méchoui cuit sur braise, nos keftas pétries à la main, nos brochettes marinées avec des épices sélectionnées — tout est fait avec le soin d'un artisan qui signe son travail.
+                مشوينا على الجمر، كفتتنا المعجونة باليد، بروشيتنا المتبلة بالبهارات المختارة — كل شيء يُصنع باعتناء الحرفي الذي يضع اسمه على عمله.
               </p>
             </div>
 
@@ -177,13 +177,13 @@ export default function About() {
                   </div>
                   <div>
                     <div
-                      className="font-bold text-sm mb-1"
+                      className="font-bold text-sm mb-1 font-arabic"
                       style={{ color: "hsl(30, 40%, 88%)" }}
                     >
                       {pillar.title}
                     </div>
                     <div
-                      className="text-sm leading-relaxed"
+                      className="text-sm leading-relaxed font-arabic"
                       style={{ color: "hsl(30, 20%, 58%)" }}
                     >
                       {pillar.desc}

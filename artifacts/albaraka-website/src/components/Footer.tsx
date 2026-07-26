@@ -37,11 +37,10 @@ export default function Footer() {
               </div>
             </div>
             <p
-              className="text-sm leading-relaxed mb-4"
+              className="text-sm leading-relaxed mb-4 font-arabic"
               style={{ color: "hsl(30, 20%, 55%)" }}
             >
-              مجزرة ومشواة البركة — Boucherie & Grill halal au cœur de Salé.
-              Fraîcheur, tradition, et fierté depuis des décennies.
+              مجزرة ومشواة البركة — لحم حلال طازج في قلب سلا. الطازجية والتقليد والفخر منذ عقود.
             </p>
 
             {/* Social icons */}
@@ -71,24 +70,24 @@ export default function Footer() {
           {/* Navigation */}
           <div>
             <h4
-              className="text-xs font-semibold tracking-[0.2em] uppercase mb-5"
+              className="text-xs font-semibold tracking-[0.2em] uppercase mb-5 font-arabic"
               style={{ color: "hsl(10, 72%, 55%)" }}
             >
-              Navigation
+              روابط سريعة
             </h4>
             <ul className="space-y-3">
               {[
-                { label: "Accueil", href: "#accueil" },
-                { label: "À Propos", href: "#apropos" },
-                { label: "Nos Services", href: "#services" },
-                { label: "Galerie", href: "#galerie" },
-                { label: "Contact", href: "#contact" },
+                { label: "الرئيسية", href: "#accueil" },
+                { label: "من نحن", href: "#apropos" },
+                { label: "خدماتنا", href: "#services" },
+                { label: "المعرض", href: "#galerie" },
+                { label: "اتصل بنا", href: "#contact" },
               ].map((link) => (
                 <li key={link.href}>
                   <a
                     href={link.href}
                     onClick={(e) => { e.preventDefault(); handleNavClick(link.href); }}
-                    className="text-sm transition-colors duration-200 hover:opacity-100"
+                    className="text-sm transition-colors duration-200 hover:opacity-100 font-arabic"
                     style={{ color: "hsl(30, 20%, 58%)" }}
                     onMouseEnter={(e) => {
                       (e.currentTarget as HTMLAnchorElement).style.color = "hsl(36, 80%, 60%)";
@@ -96,7 +95,7 @@ export default function Footer() {
                     onMouseLeave={(e) => {
                       (e.currentTarget as HTMLAnchorElement).style.color = "hsl(30, 20%, 58%)";
                     }}
-                    data-testid={`link-footer-${link.label.toLowerCase().replace(/\s/g, "-")}`}
+                    data-testid={`link-footer-${link.href.replace("#", "")}`}
                   >
                     {link.label}
                   </a>
@@ -108,21 +107,21 @@ export default function Footer() {
           {/* Contact info */}
           <div>
             <h4
-              className="text-xs font-semibold tracking-[0.2em] uppercase mb-5"
+              className="text-xs font-semibold tracking-[0.2em] uppercase mb-5 font-arabic"
               style={{ color: "hsl(10, 72%, 55%)" }}
             >
-              Informations
+              معلومات
             </h4>
-            <div className="space-y-3 text-sm" style={{ color: "hsl(30, 20%, 58%)" }}>
+            <div className="space-y-3 text-sm font-arabic" style={{ color: "hsl(30, 20%, 58%)" }}>
               <p>
                 <span className="font-semibold" style={{ color: "hsl(30, 30%, 70%)" }}>
-                  Adresse :
+                  العنوان :
                 </span>{" "}
-                14 Av. Mediouna, Salé
+                14 Av. Mediouna، سلا
               </p>
               <p>
                 <span className="font-semibold" style={{ color: "hsl(30, 30%, 70%)" }}>
-                  Tel :
+                  الهاتف :
                 </span>{" "}
                 <a
                   href="tel:+212660824499"
@@ -135,15 +134,15 @@ export default function Footer() {
               </p>
               <p>
                 <span className="font-semibold" style={{ color: "hsl(30, 30%, 70%)" }}>
-                  Lun–Sam :
+                  الإثنين – السبت :
                 </span>{" "}
-                7h – 21h
+                7:00 – 21:00
               </p>
               <p>
                 <span className="font-semibold" style={{ color: "hsl(30, 30%, 70%)" }}>
-                  Dimanche :
+                  الأحد :
                 </span>{" "}
-                7h – 14h
+                7:00 – 14:00
               </p>
             </div>
           </div>
@@ -154,16 +153,16 @@ export default function Footer() {
           className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4"
           style={{ borderTop: "1px solid rgba(255,255,255,0.06)" }}
         >
-          <p className="text-xs" style={{ color: "hsl(30, 15%, 40%)" }}>
-            © 2025 مجزرة ومشواة البركة — Al-Baraka Butchery & Grill. Tous droits réservés.
+          <p className="text-xs font-arabic" style={{ color: "hsl(30, 15%, 40%)" }}>
+            © 2025 مجزرة ومشواة البركة. جميع الحقوق محفوظة.
           </p>
-          <div className="flex items-center gap-4 text-xs" style={{ color: "hsl(30, 15%, 40%)" }}>
+          <div className="flex items-center gap-4 text-xs font-arabic" style={{ color: "hsl(30, 15%, 40%)" }}>
             <a
               href="#"
               className="hover:opacity-70 transition-opacity"
               data-testid="link-footer-privacy"
             >
-              Confidentialité
+              الخصوصية
             </a>
             <span>·</span>
             <a
@@ -171,10 +170,10 @@ export default function Footer() {
               className="hover:opacity-70 transition-opacity"
               data-testid="link-footer-terms"
             >
-              Conditions
+              الشروط
             </a>
             <span>·</span>
-            <span>Fait avec ❤️ à Salé</span>
+            <span>صُنع بـ❤️ في سلا</span>
           </div>
         </div>
       </div>

@@ -46,10 +46,10 @@ export default function Hero() {
         >
           <div className="h-px w-12 ember-gradient" />
           <span
-            className="text-xs font-semibold tracking-[0.25em] uppercase"
+            className="text-xs font-semibold tracking-[0.25em] uppercase font-arabic"
             style={{ color: "hsl(36, 80%, 62%)" }}
           >
-            Halal — سلا — منذ سنوات
+            حلال — سلا — منذ سنوات
           </span>
           <div className="h-px w-12 ember-gradient" />
         </motion.div>
@@ -71,15 +71,15 @@ export default function Hero() {
           أحسن الكباب في سلا
         </motion.h1>
 
-        {/* French subtitle */}
+        {/* Arabic subtitle */}
         <motion.p
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.65 }}
-          className="text-lg md:text-xl font-medium mb-3"
+          className="text-lg md:text-xl font-medium mb-3 font-arabic"
           style={{ color: "hsl(30, 40%, 78%)" }}
         >
-          Le meilleur grill de Salé — Viande fraîche, 100% Halal
+          أفضل مشوى في سلا — لحم طازج، 100٪ حلال
         </motion.p>
 
         <motion.p
@@ -92,7 +92,7 @@ export default function Hero() {
             direction: "rtl",
           }}
         >
-          مجزرة ومشواة البركة — 14 Av. Mediouna, Salé
+          مجزرة ومشواة البركة — 14 Av. Mediouna، سلا
         </motion.p>
 
         {/* CTA Buttons */}
@@ -104,7 +104,7 @@ export default function Hero() {
         >
           <a
             href="tel:+212660824499"
-            className="flex items-center gap-3 px-8 py-4 rounded-xl font-bold text-base transition-all duration-300 hover:scale-105 active:scale-95 hover:shadow-2xl"
+            className="flex items-center gap-3 px-8 py-4 rounded-xl font-bold text-base transition-all duration-300 hover:scale-105 active:scale-95 hover:shadow-2xl font-arabic"
             style={{
               background: "hsl(10, 72%, 45%)",
               color: "hsl(30, 40%, 97%)",
@@ -113,12 +113,12 @@ export default function Hero() {
             data-testid="button-call-hero"
           >
             <Phone size={18} strokeWidth={2.5} />
-            <span>Appeler Maintenant</span>
+            <span>اتصل الآن</span>
           </a>
 
           <button
             onClick={scrollToContact}
-            className="flex items-center gap-3 px-8 py-4 rounded-xl font-bold text-base transition-all duration-300 hover:scale-105 active:scale-95"
+            className="flex items-center gap-3 px-8 py-4 rounded-xl font-bold text-base transition-all duration-300 hover:scale-105 active:scale-95 font-arabic"
             style={{
               background: "transparent",
               color: "hsl(30, 40%, 90%)",
@@ -135,7 +135,7 @@ export default function Hero() {
             data-testid="button-devis-hero"
           >
             <FileText size={18} strokeWidth={2} />
-            <span>Obtenir un Devis</span>
+            <span>احصل على عرض سعر</span>
           </button>
         </motion.div>
 
@@ -147,19 +147,19 @@ export default function Hero() {
           className="flex items-center justify-center gap-10 mt-16"
         >
           {[
-            { value: "100%", label: "Halal Certifié" },
-            { value: "7j/7", label: "Ouvert" },
-            { value: "Salé", label: "Depuis toujours" },
+            { value: "100٪", label: "حلال معتمد" },
+            { value: "7/7", label: "مفتوح" },
+            { value: "سلا", label: "منذ الأزل" },
           ].map((stat) => (
             <div key={stat.label} className="text-center">
               <div
-                className="text-2xl font-black"
+                className="text-2xl font-black font-arabic"
                 style={{ color: "hsl(36, 80%, 62%)" }}
               >
                 {stat.value}
               </div>
               <div
-                className="text-xs font-medium mt-1"
+                className="text-xs font-medium mt-1 font-arabic"
                 style={{ color: "hsl(30, 30%, 58%)" }}
               >
                 {stat.label}

@@ -4,34 +4,31 @@ import { Star, Quote } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Mohammed A.",
-    location: "Salé — Tabriquet",
+    name: "محمد أ.",
+    location: "سلا — طبريقت",
     rating: 5,
-    text: "Kayn chi méchoui bhal dial Al-Baraka? Ma kaynsh! Dar liya wahed lmechoui l'Aïd bkol kamalet w lfriha. Merci bzef, had ennass wla famille.",
-    textFr: "Rien ne vaut le méchoui d'Al-Baraka. Ils ont préparé le méchoui de l'Aïd pour toute ma famille — parfait jusqu'au dernier morceau.",
-    initials: "MA",
+    text: "ما كاين كيف المشوي ديال البركة! درو ليا واحد المشوي لعيد بكمال وفريحة. شكراً بزاف، هاد الناس ولاو عيلة.",
+    initials: "م.أ",
   },
   {
-    name: "Fatima B.",
-    location: "Salé — Hay Karima",
+    name: "فاطمة ب.",
+    location: "سلا — حي كريمة",
     rating: 5,
-    text: "Kol nhar l-khamis kanjib kefta men Al-Baraka. Nta'rfa ila kefta tatab3i, man dik l-kefta li t3arfha. Les enfants adorent — ils savent la différence.",
-    textFr: "Chaque jeudi je prends la kefta d'Al-Baraka. Les enfants refusent d'en manger ailleurs. C'est la kefta de référence à Salé.",
-    initials: "FB",
+    text: "كل نهار الخميس كنجيب الكفتة من البركة. ولادي ما قبلوش يكلوها من بلاصة خرى. هي الكفتة المرجع في سلا.",
+    initials: "ف.ب",
   },
   {
-    name: "Youssef K.",
-    location: "Salé — Médina",
+    name: "يوسف ك.",
+    location: "سلا — المدينة",
     rating: 5,
-    text: "Mon restaurant s'approvisionne chez Al-Baraka depuis trois ans. La qualité ne bouge pas, les prix restent justes. Partenaires de confiance.",
-    textFr: "Fournisseur exclusif de mon restaurant depuis 3 ans. La régularité de la qualité, c'est rare. Je recommande sans hésitation.",
-    initials: "YK",
+    text: "المطعم ديالي كيتزود من البركة من تلاتة سنين. الجودة ما تتبدلش والأثمان بالعدل. شركاء بثقة حقيقية.",
+    initials: "ي.ك",
   },
 ];
 
 function StarRating({ count }: { count: number }) {
   return (
-    <div className="flex gap-1" aria-label={`${count} étoiles sur 5`}>
+    <div className="flex gap-1" aria-label={`${count} نجوم من 5`}>
       {Array.from({ length: 5 }).map((_, i) => (
         <Star
           key={i}
@@ -71,21 +68,21 @@ export default function Testimonials() {
           <div className="flex items-center justify-center gap-3 mb-4">
             <div className="h-px w-12 ember-gradient" />
             <span
-              className="text-xs font-semibold tracking-[0.2em] uppercase"
+              className="text-xs font-semibold tracking-[0.2em] uppercase font-arabic"
               style={{ color: "hsl(10, 72%, 55%)" }}
             >
-              Témoignages
+              آراء العملاء
             </span>
             <div className="h-px w-12 ember-gradient" />
           </div>
 
           <h2
-            className="text-4xl sm:text-5xl font-black mb-4 leading-tight"
+            className="text-4xl sm:text-5xl font-black mb-4 leading-tight font-arabic"
             style={{ color: "hsl(30, 40%, 93%)" }}
           >
-            Ce que disent
+            ماذا يقول
             <br />
-            <span style={{ color: "hsl(36, 80%, 58%)" }}>nos clients</span>
+            <span style={{ color: "hsl(36, 80%, 58%)" }}>عملاؤنا</span>
           </h2>
 
           <p
@@ -119,19 +116,13 @@ export default function Testimonials() {
               {/* Rating */}
               <StarRating count={t.rating} />
 
-              {/* Main text — Darija/French mixed */}
+              {/* Main text */}
               <blockquote>
                 <p
-                  className="text-sm leading-relaxed italic mb-3"
-                  style={{ color: "hsl(30, 30%, 72%)" }}
+                  className="text-sm leading-relaxed font-arabic"
+                  style={{ color: "hsl(30, 30%, 72%)", direction: "rtl" }}
                 >
                   "{t.text}"
-                </p>
-                <p
-                  className="text-xs leading-relaxed"
-                  style={{ color: "hsl(30, 20%, 55%)" }}
-                >
-                  {t.textFr}
                 </p>
               </blockquote>
 
@@ -141,23 +132,23 @@ export default function Testimonials() {
               {/* Author */}
               <div className="flex items-center gap-3">
                 <div
-                  className="w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0"
+                  className="w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0 font-arabic"
                   style={{
                     background: "rgba(192,57,43,0.2)",
                     color: "hsl(10, 72%, 65%)",
                   }}
-                  aria-label={`Avatar de ${t.name}`}
+                  aria-label={`صورة ${t.name}`}
                 >
                   {t.initials}
                 </div>
                 <div>
                   <div
-                    className="font-semibold text-sm"
+                    className="font-semibold text-sm font-arabic"
                     style={{ color: "hsl(30, 40%, 88%)" }}
                   >
                     {t.name}
                   </div>
-                  <div className="text-xs" style={{ color: "hsl(30, 20%, 50%)" }}>
+                  <div className="text-xs font-arabic" style={{ color: "hsl(30, 20%, 50%)" }}>
                     {t.location}
                   </div>
                 </div>

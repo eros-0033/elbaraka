@@ -14,58 +14,50 @@ import {
 const services = [
   {
     icon: Beef,
-    title: "Viande Fraîche",
-    titleAr: "لحم طازج",
-    desc: "Agneaux et bœufs sélectionnés quotidiennement. Coupes classiques et spéciales.",
+    title: "لحم طازج",
+    desc: "خراف وبقر مختارة يومياً. قطع كلاسيكية وخاصة حسب الطلب.",
     accent: "ember",
   },
   {
     icon: Flame,
-    title: "Kefta & Brochettes",
-    titleAr: "كفتة وبروشيت",
-    desc: "Pétries à la main, marinées aux épices marocaines, cuites sur charbon de bois.",
+    title: "كفتة وبروشيت",
+    desc: "معجونة باليد، متبلة بالبهارات المغربية، مشوية على فحم الخشب.",
     accent: "gold",
   },
   {
     icon: Crown,
-    title: "Méchoui",
-    titleAr: "المشوي الكامل",
-    desc: "Agneau entier rôti en tradition. Pour mariages, fêtes et grandes occasions.",
+    title: "المشوي الكامل",
+    desc: "خروف كامل مشوي بالطريقة التقليدية. للأعراس والأعياد والمناسبات الكبرى.",
     accent: "ember",
   },
   {
     icon: Scissors,
-    title: "Découpe Sur Mesure",
-    titleAr: "تقطيع حسب الطلب",
-    desc: "Votre boucher taille exactement ce que vous voulez — rien de plus, rien de moins.",
+    title: "تقطيع حسب الطلب",
+    desc: "قصابك يقطع بالضبط ما تريده — لا أكثر، لا أقل.",
     accent: "gold",
   },
   {
     icon: Package,
-    title: "Commande en Gros",
-    titleAr: "طلبيات بالجملة",
-    desc: "Restaurants, traiteurs, événements. Volumes importants avec tarifs préférentiels.",
+    title: "طلبيات بالجملة",
+    desc: "مطاعم ومطابخ ومناسبات. كميات كبيرة بأسعار تفضيلية.",
     accent: "ember",
   },
   {
     icon: Zap,
-    title: "Service Rapide",
-    titleAr: "خدمة سريعة",
-    desc: "Vous êtes pressé ? On vous sert en quelques minutes. Sans compromis sur la qualité.",
+    title: "خدمة سريعة",
+    desc: "مستعجل؟ نخدمك في دقائق معدودة. دون أي تنازل عن الجودة.",
     accent: "gold",
   },
   {
     icon: ShieldCheck,
-    title: "Halal Certifié",
-    titleAr: "حلال معتمد",
-    desc: "Abattage conforme aux règles islamiques. Certification vérifiée et renouvelée.",
+    title: "حلال معتمد",
+    desc: "ذبح وفق أحكام الشريعة الإسلامية. شهادة موثقة ومجددة باستمرار.",
     accent: "ember",
   },
   {
     icon: Truck,
-    title: "Livraison Locale",
-    titleAr: "توصيل محلي",
-    desc: "Livraison à domicile dans les quartiers de Salé. Appelez pour les modalités.",
+    title: "توصيل محلي",
+    desc: "توصيل لعزيزكم في أحياء سلا. اتصلوا بنا للتفاصيل.",
     accent: "gold",
   },
 ];
@@ -100,28 +92,28 @@ export default function Services() {
           <div className="flex items-center justify-center gap-3 mb-4">
             <div className="h-px w-12 ember-gradient" />
             <span
-              className="text-xs font-semibold tracking-[0.2em] uppercase"
+              className="text-xs font-semibold tracking-[0.2em] uppercase font-arabic"
               style={{ color: "hsl(10, 72%, 55%)" }}
             >
-              Nos Services
+              خدماتنا
             </span>
             <div className="h-px w-12 ember-gradient" />
           </div>
 
           <h2
-            className="text-4xl sm:text-5xl font-black mb-4 leading-tight"
+            className="text-4xl sm:text-5xl font-black mb-4 leading-tight font-arabic"
             style={{ color: "hsl(30, 40%, 93%)" }}
           >
-            Tout ce dont vous
+            كل ما
             <br />
-            <span style={{ color: "hsl(36, 80%, 58%)" }}>avez besoin</span>
+            <span style={{ color: "hsl(36, 80%, 58%)" }}>تحتاجه</span>
           </h2>
 
           <p
-            className="text-base max-w-xl mx-auto"
+            className="text-base max-w-xl mx-auto font-arabic"
             style={{ color: "hsl(30, 25%, 62%)" }}
           >
-            De la viande fraîche du matin au méchoui du vendredi soir — Al-Baraka vous accompagne à chaque occasion.
+            من اللحم الطازج صباحاً إلى مشوي الجمعة مساءً — البركة معكم في كل مناسبة.
           </p>
         </motion.div>
 
@@ -164,24 +156,12 @@ export default function Services() {
               {/* Text */}
               <div>
                 <h3
-                  className="font-bold text-base mb-1"
+                  className="font-bold text-base mb-2 font-arabic"
                   style={{ color: "hsl(30, 40%, 90%)" }}
                 >
                   {service.title}
                 </h3>
-                <p
-                  className="font-arabic text-sm mb-2"
-                  style={{
-                    color:
-                      service.accent === "ember"
-                        ? "hsl(10, 60%, 55%)"
-                        : "hsl(36, 70%, 55%)",
-                    direction: "rtl",
-                  }}
-                >
-                  {service.titleAr}
-                </p>
-                <p className="text-sm leading-relaxed" style={{ color: "hsl(30, 20%, 58%)" }}>
+                <p className="text-sm leading-relaxed font-arabic" style={{ color: "hsl(30, 20%, 58%)" }}>
                   {service.desc}
                 </p>
               </div>

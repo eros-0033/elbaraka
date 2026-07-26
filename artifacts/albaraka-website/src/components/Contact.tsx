@@ -39,21 +39,21 @@ export default function Contact() {
           <div className="flex items-center justify-center gap-3 mb-4">
             <div className="h-px w-12 ember-gradient" />
             <span
-              className="text-xs font-semibold tracking-[0.2em] uppercase"
+              className="text-xs font-semibold tracking-[0.2em] uppercase font-arabic"
               style={{ color: "hsl(10, 72%, 55%)" }}
             >
-              Contact & Infos
+              تواصل معنا
             </span>
             <div className="h-px w-12 ember-gradient" />
           </div>
 
           <h2
-            className="text-4xl sm:text-5xl font-black mb-4 leading-tight"
+            className="text-4xl sm:text-5xl font-black mb-4 leading-tight font-arabic"
             style={{ color: "hsl(30, 40%, 93%)" }}
           >
-            Venez nous voir
+            زوروا مجزرة البركة
             <br />
-            <span style={{ color: "hsl(36, 80%, 58%)" }}>à Salé</span>
+            <span style={{ color: "hsl(36, 80%, 58%)" }}>في سلا</span>
           </h2>
 
           <p
@@ -88,11 +88,11 @@ export default function Contact() {
                   <Phone size={22} style={{ color: "hsl(10, 72%, 58%)" }} />
                 </div>
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-widest" style={{ color: "hsl(30, 25%, 55%)" }}>
-                    Appelez-nous
-                  </p>
-                  <p className="text-xs" style={{ color: "hsl(30, 20%, 45%)" }}>
+                  <p className="text-xs font-semibold uppercase tracking-widest font-arabic" style={{ color: "hsl(30, 25%, 55%)" }}>
                     اتصلوا بنا
+                  </p>
+                  <p className="text-xs font-arabic" style={{ color: "hsl(30, 20%, 45%)" }}>
+                    نستقبل طلباتكم باستمرار
                   </p>
                 </div>
               </div>
@@ -104,8 +104,8 @@ export default function Contact() {
               >
                 06 60 82 44 99
               </a>
-              <p className="text-sm mt-2" style={{ color: "hsl(30, 25%, 58%)" }}>
-                Répondons à vos questions, prenons vos commandes.
+              <p className="text-sm mt-2 font-arabic" style={{ color: "hsl(30, 25%, 58%)" }}>
+                نجيب على أسئلتكم ونستقبل طلباتكم.
               </p>
             </div>
 
@@ -125,14 +125,14 @@ export default function Contact() {
                   <MapPin size={18} style={{ color: "hsl(36, 80%, 58%)" }} />
                 </div>
                 <div>
-                  <p className="font-bold text-base mb-1" style={{ color: "hsl(30, 40%, 90%)" }}>
-                    Notre Adresse
+                  <p className="font-bold text-base mb-1 font-arabic" style={{ color: "hsl(30, 40%, 90%)" }}>
+                    عنواننا
                   </p>
-                  <p className="text-sm" style={{ color: "hsl(30, 25%, 65%)" }}>
+                  <p className="text-sm font-arabic" style={{ color: "hsl(30, 25%, 65%)" }}>
                     14 Av. Mediouna
                   </p>
-                  <p className="text-sm" style={{ color: "hsl(30, 25%, 55%)" }}>
-                    Salé, Maroc
+                  <p className="text-sm font-arabic" style={{ color: "hsl(30, 25%, 55%)" }}>
+                    سلا، المغرب
                   </p>
                 </div>
               </div>
@@ -154,16 +154,16 @@ export default function Contact() {
                   <Clock size={18} style={{ color: "hsl(36, 80%, 58%)" }} />
                 </div>
                 <div className="w-full">
-                  <p className="font-bold text-base mb-3" style={{ color: "hsl(30, 40%, 90%)" }}>
-                    Horaires d'ouverture
+                  <p className="font-bold text-base mb-3 font-arabic" style={{ color: "hsl(30, 40%, 90%)" }}>
+                    أوقات العمل
                   </p>
                   <div className="space-y-2">
                     {[
-                      { day: "Lundi — Samedi", time: "7h00 — 21h00" },
-                      { day: "Dimanche", time: "7h00 — 14h00" },
+                      { day: "الاثنين — السبت", time: "7:00 — 21:00" },
+                      { day: "الأحد", time: "7:00 — 14:00" },
                     ].map((h) => (
                       <div key={h.day} className="flex justify-between items-center">
-                        <span className="text-sm" style={{ color: "hsl(30, 25%, 60%)" }}>
+                        <span className="text-sm font-arabic" style={{ color: "hsl(30, 25%, 60%)" }}>
                           {h.day}
                         </span>
                         <span
@@ -189,7 +189,6 @@ export default function Contact() {
                 position: "relative",
               }}
             >
-              {/* Stylized map pin illustration */}
               <div className="absolute inset-0 flex flex-col items-center justify-center gap-3">
                 <div
                   className="w-16 h-16 rounded-full flex items-center justify-center"
@@ -198,17 +197,17 @@ export default function Contact() {
                   <MapPin size={32} style={{ color: "hsl(10, 72%, 55%)" }} />
                 </div>
                 <div className="text-center">
-                  <p className="font-bold text-sm" style={{ color: "hsl(30, 40%, 85%)" }}>
-                    Al-Baraka Boucherie
+                  <p className="font-bold text-sm font-arabic" style={{ color: "hsl(30, 40%, 85%)" }}>
+                    مجزرة البركة
                   </p>
-                  <p className="text-xs mt-1" style={{ color: "hsl(30, 25%, 55%)" }}>
-                    14 Av. Mediouna, Salé
+                  <p className="text-xs mt-1 font-arabic" style={{ color: "hsl(30, 25%, 55%)" }}>
+                    14 Av. Mediouna، سلا
                   </p>
                   <a
                     href="https://maps.google.com/?q=14+Avenue+Mediouna+Sale+Morocco"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-block mt-2 text-xs font-semibold px-3 py-1 rounded-full transition-opacity hover:opacity-80"
+                    className="inline-block mt-2 text-xs font-semibold px-3 py-1 rounded-full transition-opacity hover:opacity-80 font-arabic"
                     style={{
                       background: "rgba(192,57,43,0.2)",
                       color: "hsl(10, 72%, 65%)",
@@ -216,7 +215,7 @@ export default function Contact() {
                     }}
                     data-testid="link-maps"
                   >
-                    Voir sur Google Maps
+                    عرض على خرائط جوجل
                   </a>
                 </div>
               </div>
@@ -249,10 +248,10 @@ export default function Contact() {
               }}
             >
               <h3
-                className="text-2xl font-black mb-2"
+                className="text-2xl font-black mb-2 font-arabic"
                 style={{ color: "hsl(30, 40%, 92%)" }}
               >
-                Obtenir un Devis
+                احصل على عرض سعر
               </h3>
               <p
                 className="font-arabic text-sm mb-6"
@@ -273,11 +272,11 @@ export default function Contact() {
                   >
                     <Send size={28} style={{ color: "hsl(10, 72%, 55%)" }} />
                   </div>
-                  <h4 className="font-bold text-xl mb-2" style={{ color: "hsl(30, 40%, 92%)" }}>
-                    Message envoyé !
+                  <h4 className="font-bold text-xl mb-2 font-arabic" style={{ color: "hsl(30, 40%, 92%)" }}>
+                    تم إرسال رسالتك!
                   </h4>
-                  <p className="text-sm" style={{ color: "hsl(30, 25%, 60%)" }}>
-                    Nous vous contacterons très bientôt. شكراً
+                  <p className="text-sm font-arabic" style={{ color: "hsl(30, 25%, 60%)" }}>
+                    سنتواصل معكم قريباً جداً. شكراً
                   </p>
                 </motion.div>
               ) : (
@@ -285,20 +284,20 @@ export default function Contact() {
                   {/* Name */}
                   <div>
                     <label
-                      className="block text-xs font-semibold mb-2 uppercase tracking-widest"
+                      className="block text-xs font-semibold mb-2 uppercase tracking-widest font-arabic"
                       style={{ color: "hsl(30, 25%, 58%)" }}
                       htmlFor="contact-name"
                     >
-                      Nom complet
+                      الاسم الكامل
                     </label>
                     <input
                       id="contact-name"
                       type="text"
                       required
-                      placeholder="Votre nom"
+                      placeholder="اسمك الكامل"
                       value={form.name}
                       onChange={(e) => setForm({ ...form, name: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm transition-all duration-200 outline-none"
+                      className="w-full px-4 py-3 rounded-xl text-sm transition-all duration-200 outline-none font-arabic"
                       style={{
                         background: "hsl(22, 44%, 7%)",
                         border: "1px solid rgba(255,255,255,0.1)",
@@ -317,11 +316,11 @@ export default function Contact() {
                   {/* Phone */}
                   <div>
                     <label
-                      className="block text-xs font-semibold mb-2 uppercase tracking-widest"
+                      className="block text-xs font-semibold mb-2 uppercase tracking-widest font-arabic"
                       style={{ color: "hsl(30, 25%, 58%)" }}
                       htmlFor="contact-phone"
                     >
-                      Téléphone
+                      رقم الهاتف
                     </label>
                     <input
                       id="contact-phone"
@@ -348,16 +347,16 @@ export default function Contact() {
                   {/* Email */}
                   <div>
                     <label
-                      className="block text-xs font-semibold mb-2 uppercase tracking-widest"
+                      className="block text-xs font-semibold mb-2 uppercase tracking-widest font-arabic"
                       style={{ color: "hsl(30, 25%, 58%)" }}
                       htmlFor="contact-email"
                     >
-                      Email
+                      البريد الإلكتروني
                     </label>
                     <input
                       id="contact-email"
                       type="email"
-                      placeholder="votre@email.com"
+                      placeholder="بريدك@example.com"
                       value={form.email}
                       onChange={(e) => setForm({ ...form, email: e.target.value })}
                       className="w-full px-4 py-3 rounded-xl text-sm transition-all duration-200 outline-none"
@@ -379,20 +378,20 @@ export default function Contact() {
                   {/* Message */}
                   <div>
                     <label
-                      className="block text-xs font-semibold mb-2 uppercase tracking-widest"
+                      className="block text-xs font-semibold mb-2 uppercase tracking-widest font-arabic"
                       style={{ color: "hsl(30, 25%, 58%)" }}
                       htmlFor="contact-message"
                     >
-                      Message / Commande
+                      الرسالة / الطلب
                     </label>
                     <textarea
                       id="contact-message"
                       rows={4}
                       required
-                      placeholder="Décrivez votre commande ou posez votre question..."
+                      placeholder="صفوا طلبكم أو اطرحوا سؤالكم..."
                       value={form.message}
                       onChange={(e) => setForm({ ...form, message: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm transition-all duration-200 outline-none resize-none"
+                      className="w-full px-4 py-3 rounded-xl text-sm transition-all duration-200 outline-none resize-none font-arabic"
                       style={{
                         background: "hsl(22, 44%, 7%)",
                         border: "1px solid rgba(255,255,255,0.1)",
@@ -410,7 +409,7 @@ export default function Contact() {
 
                   <button
                     type="submit"
-                    className="flex items-center justify-center gap-3 px-6 py-4 rounded-xl font-bold text-base transition-all duration-300 hover:scale-[1.02] active:scale-[0.98] mt-2"
+                    className="flex items-center justify-center gap-3 px-6 py-4 rounded-xl font-bold text-base transition-all duration-300 hover:scale-[1.02] active:scale-[0.98] mt-2 font-arabic"
                     style={{
                       background: "hsl(10, 72%, 45%)",
                       color: "hsl(30, 40%, 97%)",
@@ -419,13 +418,13 @@ export default function Contact() {
                     data-testid="button-submit-contact"
                   >
                     <Send size={18} />
-                    <span>Envoyer le Message</span>
+                    <span>إرسال الرسالة</span>
                   </button>
 
                   {/* Social links */}
                   <div className="flex items-center gap-3 mt-4 pt-4" style={{ borderTop: "1px solid rgba(255,255,255,0.07)" }}>
-                    <span className="text-xs" style={{ color: "hsl(30, 20%, 48%)" }}>
-                      Aussi sur :
+                    <span className="text-xs font-arabic" style={{ color: "hsl(30, 20%, 48%)" }}>
+                      تابعونا على :
                     </span>
                     {[
                       { icon: Facebook, href: "#", label: "Facebook", color: "hsl(220, 60%, 55%)" },

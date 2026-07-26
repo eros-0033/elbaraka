@@ -3,11 +3,11 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Phone, Menu, X } from "lucide-react";
 
 const navLinks = [
-  { label: "Accueil", href: "#accueil" },
-  { label: "À Propos", href: "#apropos" },
-  { label: "Services", href: "#services" },
-  { label: "Galerie", href: "#galerie" },
-  { label: "Contact", href: "#contact" },
+  { label: "الرئيسية", href: "#accueil" },
+  { label: "من نحن", href: "#apropos" },
+  { label: "خدماتنا", href: "#services" },
+  { label: "المعرض", href: "#galerie" },
+  { label: "اتصل بنا", href: "#contact" },
 ];
 
 export default function Navbar() {
@@ -50,7 +50,7 @@ export default function Navbar() {
             </span>
             <span
               className="text-xs font-semibold tracking-widest uppercase"
-              style={{ color: "hsl(30, 40%, 70%)", letterSpacing: "0.2em" }}
+              style={{ color: "hsl(30, 40%, 70%)", letterSpacing: "0.15em" }}
             >
               Al-Baraka
             </span>
@@ -63,9 +63,9 @@ export default function Navbar() {
                 key={link.href}
                 href={link.href}
                 onClick={(e) => { e.preventDefault(); handleNavClick(link.href); }}
-                className="nav-link text-sm font-medium transition-colors duration-200"
+                className="nav-link text-sm font-medium transition-colors duration-200 font-arabic"
                 style={{ color: "hsl(30, 35%, 80%)" }}
-                data-testid={`link-nav-${link.label.toLowerCase().replace(/\s/g, "-")}`}
+                data-testid={`link-nav-${link.href.replace("#", "")}`}
               >
                 {link.label}
               </a>
@@ -76,7 +76,7 @@ export default function Navbar() {
           <div className="flex items-center gap-3">
             <a
               href="tel:+212660824499"
-              className="hidden sm:flex items-center gap-2 px-4 py-2 rounded-lg font-semibold text-sm transition-all duration-300 hover:scale-105 active:scale-95"
+              className="hidden sm:flex items-center gap-2 px-4 py-2 rounded-lg font-semibold text-sm transition-all duration-300 hover:scale-105 active:scale-95 font-arabic"
               style={{
                 background: "hsl(10, 72%, 45%)",
                 color: "hsl(30, 40%, 96%)",
@@ -85,14 +85,14 @@ export default function Navbar() {
               data-testid="button-call-nav"
             >
               <Phone size={15} strokeWidth={2.5} />
-              <span>Appeler Maintenant</span>
+              <span>اتصل الآن</span>
             </a>
 
             <button
               className="lg:hidden p-2 rounded-lg transition-colors"
               style={{ color: "hsl(30, 40%, 80%)" }}
               onClick={() => setMobileOpen(!mobileOpen)}
-              aria-label="Toggle menu"
+              aria-label="فتح القائمة"
               data-testid="button-menu-toggle"
             >
               {mobileOpen ? <X size={22} /> : <Menu size={22} />}
@@ -118,19 +118,19 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={(e) => { e.preventDefault(); handleNavClick(link.href); }}
-                  className="text-base font-medium py-2 border-b transition-colors"
+                  className="text-base font-medium py-2 border-b transition-colors font-arabic"
                   style={{
                     color: "hsl(30, 40%, 85%)",
                     borderColor: "rgba(192,57,43,0.2)",
                   }}
-                  data-testid={`link-mobile-${link.label.toLowerCase().replace(/\s/g, "-")}`}
+                  data-testid={`link-mobile-${link.href.replace("#", "")}`}
                 >
                   {link.label}
                 </a>
               ))}
               <a
                 href="tel:+212660824499"
-                className="flex items-center justify-center gap-2 py-3 rounded-lg font-semibold mt-2"
+                className="flex items-center justify-center gap-2 py-3 rounded-lg font-semibold mt-2 font-arabic"
                 style={{
                   background: "hsl(10, 72%, 45%)",
                   color: "hsl(30, 40%, 96%)",
@@ -138,7 +138,7 @@ export default function Navbar() {
                 data-testid="button-call-mobile"
               >
                 <Phone size={16} />
-                <span>Appeler Maintenant</span>
+                <span>اتصل الآن</span>
               </a>
             </div>
           </motion.div>

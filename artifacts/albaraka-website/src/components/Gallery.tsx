@@ -5,44 +5,38 @@ import { X, ZoomIn } from "lucide-react";
 const galleryImages = [
   {
     src: "/gallery-kefta.jpg",
-    alt: "Kefta grillée sur braise — Al-Baraka",
-    label: "Kefta Maison",
-    labelAr: "الكفتة البلدية",
+    alt: "كفتة مشوية على الجمر — مجزرة البركة",
+    label: "كفتة المنزل",
     span: "col-span-1 row-span-2",
   },
   {
     src: "/gallery-mechoui.jpg",
-    alt: "Méchoui traditionnel, agneau entier sur broche — Al-Baraka",
-    label: "Méchoui Traditionnel",
-    labelAr: "المشوي الكامل",
+    alt: "مشوي تقليدي، خروف كامل على سيخ — مجزرة البركة",
+    label: "المشوي التقليدي",
     span: "col-span-1",
   },
   {
     src: "/gallery-cuts.jpg",
-    alt: "Découpe fraîche d'agneau halal — Al-Baraka",
-    label: "Découpe Fraîche",
-    labelAr: "لحم طازج",
+    alt: "تقطيع طازج لحم خروف حلال — مجزرة البركة",
+    label: "لحم طازج",
     span: "col-span-1",
   },
   {
     src: "/gallery-charcoal.jpg",
-    alt: "Braises ardentes, charbon de bois — Al-Baraka Grill",
-    label: "Notre Braise",
-    labelAr: "الجمر الحي",
+    alt: "جمر متقد، فحم خشبي — مشواة البركة",
+    label: "الجمر الحي",
     span: "col-span-1",
   },
   {
     src: "/gallery-shop.jpg",
-    alt: "Devanture de la boucherie Al-Baraka, Salé",
-    label: "Notre Boucherie",
-    labelAr: "المجزرة",
+    alt: "واجهة مجزرة البركة — سلا",
+    label: "مجزرتنا",
     span: "col-span-1",
   },
   {
     src: "/gallery-brochettes.jpg",
-    alt: "Brochettes marocaines — Al-Baraka",
-    label: "Brochettes",
-    labelAr: "البروشيت",
+    alt: "بروشيت مغربية — مجزرة البركة",
+    label: "البروشيت",
     span: "col-span-1",
   },
 ];
@@ -69,21 +63,21 @@ export default function Gallery() {
           <div className="flex items-center justify-center gap-3 mb-4">
             <div className="h-px w-12 ember-gradient" />
             <span
-              className="text-xs font-semibold tracking-[0.2em] uppercase"
+              className="text-xs font-semibold tracking-[0.2em] uppercase font-arabic"
               style={{ color: "hsl(10, 72%, 55%)" }}
             >
-              Galerie
+              المعرض
             </span>
             <div className="h-px w-12 ember-gradient" />
           </div>
 
           <h2
-            className="text-4xl sm:text-5xl font-black mb-4 leading-tight"
+            className="text-4xl sm:text-5xl font-black mb-4 leading-tight font-arabic"
             style={{ color: "hsl(30, 40%, 93%)" }}
           >
-            La viande,
+            اللحم،
             <br />
-            <span style={{ color: "hsl(10, 72%, 55%)" }}>le feu, l'art.</span>
+            <span style={{ color: "hsl(10, 72%, 55%)" }}>النار والفن.</span>
           </h2>
 
           <p
@@ -108,7 +102,7 @@ export default function Gallery() {
               onClick={() => setLightbox(img)}
               data-testid={`gallery-image-${i}`}
               role="button"
-              aria-label={`Voir en grand: ${img.label}`}
+              aria-label={`عرض بالحجم الكامل: ${img.label}`}
               tabIndex={0}
               onKeyDown={(e) => e.key === "Enter" && setLightbox(img)}
             >
@@ -129,14 +123,8 @@ export default function Gallery() {
               >
                 <div className="flex items-end justify-between">
                   <div>
-                    <p className="font-bold text-sm" style={{ color: "hsl(30, 40%, 95%)" }}>
+                    <p className="font-bold text-sm font-arabic" style={{ color: "hsl(30, 40%, 95%)" }}>
                       {img.label}
-                    </p>
-                    <p
-                      className="font-arabic text-xs mt-0.5"
-                      style={{ color: "hsl(36, 70%, 60%)", direction: "rtl" }}
-                    >
-                      {img.labelAr}
                     </p>
                   </div>
                   <div
@@ -164,7 +152,7 @@ export default function Gallery() {
             onClick={() => setLightbox(null)}
             role="dialog"
             aria-modal="true"
-            aria-label={`Aperçu: ${lightbox.label}`}
+            aria-label={`معاينة: ${lightbox.label}`}
           >
             <motion.div
               initial={{ scale: 0.85, opacity: 0 }}
@@ -180,21 +168,15 @@ export default function Gallery() {
                 className="w-full max-h-[80vh] object-contain rounded-2xl"
               />
               <div className="text-center mt-4">
-                <p className="font-bold text-lg" style={{ color: "hsl(30, 40%, 93%)" }}>
+                <p className="font-bold text-lg font-arabic" style={{ color: "hsl(30, 40%, 93%)" }}>
                   {lightbox.label}
-                </p>
-                <p
-                  className="font-arabic text-base"
-                  style={{ color: "hsl(36, 70%, 58%)" }}
-                >
-                  {lightbox.labelAr}
                 </p>
               </div>
               <button
                 className="absolute -top-4 -right-4 w-10 h-10 rounded-full flex items-center justify-center"
                 style={{ background: "hsl(10, 72%, 45%)", color: "white" }}
                 onClick={() => setLightbox(null)}
-                aria-label="Fermer"
+                aria-label="إغلاق"
                 data-testid="button-lightbox-close"
               >
                 <X size={18} />
